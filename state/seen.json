@@ -2,7 +2,7 @@
   "health": {
     "2GuysOnline": {
       "fail_streak": 0,
-      "usual_products": 812,
+      "usual_products": 813,
       "warned": false
     },
     "Believe Supplements": {
@@ -47,7 +47,7 @@
     },
     "Nutrition House": {
       "fail_streak": 0,
-      "usual_products": 4783,
+      "usual_products": 4782,
       "warned": false
     },
     "PoorBoy Supplements (US)": {
@@ -72,7 +72,7 @@
     },
     "SupplementSource": {
       "fail_streak": 0,
-      "usual_products": 939,
+      "usual_products": 940,
       "warned": false
     },
     "Supplements Canada": {
@@ -102,7 +102,7 @@
     },
     "Well.ca": {
       "fail_streak": 0,
-      "usual_products": 310,
+      "usual_products": 311,
       "warned": false
     }
   },
@@ -15712,7 +15712,7 @@
       "per_bar": 3.55,
       "prev_price": 49.99,
       "price": 3.55,
-      "price_changed_at": "2026-12-13T01:16:01+00:00",
+      "price_changed_at": "2026-12-13T14:33:12+00:00",
       "store": "Protein \u00e0 Rabais",
       "title": "Quest Peanut Butter Cups \u2013 Chocolat & Beurre d\u2019Arachide",
       "url": "https://www.proteinarabais.com/quest-peanut-butter-cups-chocolat-et-beurre-darachide"
@@ -24081,21 +24081,6 @@
       "title": "5 RANDOM PROTEIN BARS * Limit 3",
       "url": "https://www.supplementsource.ca/products/5-random-protein-bars?variant=41608042119216"
     },
-    "SupplementSource:7361280409648:42510635270192": {
-      "best_before": "2026-11-29",
-      "count": 6,
-      "first_seen": "2026-09-29T13:01:57+00:00",
-      "flavor": "Brookie Biscuit Brownie / 29-Nov-26",
-      "in_stock": false,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 0.83,
-      "prev_price": 8.0,
-      "price": 5.0,
-      "price_changed_at": "2026-10-29T13:14:39+00:00",
-      "store": "SupplementSource",
-      "title": "Pure Protein PURE PROTEIN BARS, 6 Bars/Box",
-      "url": "https://www.supplementsource.ca/products/pure-protein-pure-protein-bars-6-bars-box?variant=42510635270192"
-    },
     "SupplementSource:7366159859760:41202165612592": {
       "best_before": "2026-12-31",
       "count": 12,
@@ -25747,21 +25732,6 @@
       "title": "SINGLE Allmax CHEAT PROTEIN BAR, 58g",
       "url": "https://www.supplementsource.ca/products/single-allmax-cheat-protein-bar-58g?variant=43412714651696"
     },
-    "SupplementSource:8034606809136:43442286788656": {
-      "best_before": "2026-09-23",
-      "count": 1,
-      "first_seen": "2026-09-26T23:21:32+00:00",
-      "flavor": "Salt & Vinegar / 23-Sep-26",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 1.0,
-      "prev_price": null,
-      "price": 1.0,
-      "price_changed_at": null,
-      "store": "SupplementSource",
-      "title": "Vitali-T PROTEIN SUPER PUFFS, 50g",
-      "url": "https://www.supplementsource.ca/products/vitali-t-protein-super-puffs-50g?variant=43442286788656"
-    },
     "SupplementSource:8046658551856:43479202037808": {
       "best_before": "2026-11-14",
       "count": 10,
@@ -26377,21 +26347,6 @@
       "title": "Built Bar SOUR Puff 12 x 41 Grams / Box * Clearance *",
       "url": "https://supplementscanada.com/products/built-sour-puff-bar-12-x-40-49-grams?variant=55373099270217"
     },
-    "Supplements Canada:15447657644105:55373099302985": {
-      "best_before": "2026-11-20",
-      "count": 1,
-      "first_seen": "2026-09-27T00:47:07+00:00",
-      "flavor": "Sweet Peach Punch expires 11/20/2026",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 42.0,
-      "prev_price": 47.99,
-      "price": 42.0,
-      "price_changed_at": "2026-11-04T09:25:54+00:00",
-      "store": "Supplements Canada",
-      "title": "Built Bar SOUR Puff 12 x 41 Grams / Box * Clearance *",
-      "url": "https://supplementscanada.com/products/built-sour-puff-bar-12-x-40-49-grams?variant=55373099302985"
-    },
     "Supplements Canada:15447917002825:55373404930121": {
       "best_before": null,
       "count": 1,
@@ -26632,21 +26587,6 @@
       "title": "Raw Nutrition Protein Bar - 60g / Single Bar *HOT BUY*",
       "url": "https://supplementscanada.com/products/raw-nutrition-protein-bar-60g-single-bar?variant=55657210806345"
     },
-    "Supplements Canada:15534238433353:55660095045705": {
-      "best_before": null,
-      "count": 1,
-      "first_seen": "2026-09-27T00:47:07+00:00",
-      "flavor": "Cookies & Cream",
-      "in_stock": false,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 38.0,
-      "prev_price": 38.99,
-      "price": 38.0,
-      "price_changed_at": "2026-10-28T05:52:54+00:00",
-      "store": "Supplements Canada",
-      "title": "MyProtein Protein Wafers 10 x 40-42g / Box *CLEARANCE SALE*",
-      "url": "https://supplementscanada.com/products/myprotein-protein-wafers?variant=55660095045705"
-    },
     "Supplements Canada:15534239055945:55660090228809": {
       "best_before": null,
       "count": 12,
@@ -26779,21 +26719,6 @@
       "store": "Supplements Canada",
       "title": "SmartSweets Low Sugar Candy 50g / Single * HOT BUY* *GREAT STOCKING STUFFER*",
       "url": "https://supplementscanada.com/products/smartsweets-low-sugar-candy-50g-single-serving?variant=67916612337737"
-    },
-    "Supplements Canada:15549573169225:55725396721737": {
-      "best_before": null,
-      "count": 1,
-      "first_seen": "2026-09-27T00:47:07+00:00",
-      "flavor": "",
-      "in_stock": false,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 41.99,
-      "prev_price": null,
-      "price": 41.99,
-      "price_changed_at": null,
-      "store": "Supplements Canada",
-      "title": "Mammoth Protein Bar 12 X 75 Gram Box - Peanut Butter & Jelly *DOOR CRASHER*",
-      "url": "https://supplementscanada.com/products/mammoth-protein-bar-box-of-12?variant=55725396721737"
     },
     "Supplements Canada:15579521024073:55772523724873": {
       "best_before": null,
@@ -27578,21 +27503,6 @@
       "title": "Barebells Protein Bar - 12 x 55g / Box *HOT BUY*",
       "url": "https://supplementscanada.com/products/barebells-protein-bar-12x55g-box?variant=67676990996553"
     },
-    "Supplements Canada:15804650684489:67677092020297": {
-      "best_before": null,
-      "count": 12,
-      "first_seen": "2026-10-13T22:52:28+00:00",
-      "flavor": "Camp S'mores",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 4.58,
-      "prev_price": 39.99,
-      "price": 54.99,
-      "price_changed_at": "2026-11-04T09:25:54+00:00",
-      "store": "Supplements Canada",
-      "title": "Barebells Protein Bar - 12 x 55g / Box  *NEW FLAVOURS *",
-      "url": "https://supplementscanada.com/products/barebells-protein-bar-12x55g-box?variant=67677092020297"
-    },
     "Supplements Canada:15804650684489:67895570530377": {
       "best_before": null,
       "count": 12,
@@ -27667,21 +27577,6 @@
       "store": "Supplements Canada",
       "title": "Barebells Protein Bar - 55g / Single Bar  *DOOR CRASHER*",
       "url": "https://supplementscanada.com/products/barebells-protein-bar-55g-single-bar?variant=67676537684041"
-    },
-    "Supplements Canada:15860547977289:67676773843017": {
-      "best_before": null,
-      "count": 1,
-      "first_seen": "2026-10-13T22:52:28+00:00",
-      "flavor": "Camp S'Mores",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.75,
-      "prev_price": null,
-      "price": 3.75,
-      "price_changed_at": null,
-      "store": "Supplements Canada",
-      "title": "Barebells Protein Bar - 55g / Single Bar  *DOOR CRASHER*",
-      "url": "https://supplementscanada.com/products/barebells-protein-bar-55g-single-bar?variant=67676773843017"
     },
     "Supplements Canada:15860547977289:67676812050505": {
       "best_before": null,
@@ -27778,12 +27673,12 @@
       "flavor": "Chocolate Peanut Butter",
       "in_stock": true,
       "last_seen": "2026-12-13T01:16:01+00:00",
-      "per_bar": 3.37,
-      "prev_price": 44.99,
-      "price": 40.49,
-      "price_changed_at": "2026-12-12T08:48:49+00:00",
+      "per_bar": 3.33,
+      "prev_price": 40.49,
+      "price": 39.99,
+      "price_changed_at": "2026-12-13T14:33:12+00:00",
       "store": "Supplements Canada",
-      "title": "Grenade Soft Core Protein Bar - 12 x 50g / Box *HOT NEW ARRIVAL* DOOR CRASHER*",
+      "title": "Grenade Soft Core Protein Bar - 12 x 50g / Box *HOT NEW ARRIVAL* INTRO OFFER*",
       "url": "https://supplementscanada.com/products/grenade-soft-core-protein-bar-12-x-50g-box?variant=68023072325705"
     },
     "Supplements Canada:16003287711817:68023072391241": {
@@ -27793,12 +27688,12 @@
       "flavor": "Golden Caramel",
       "in_stock": true,
       "last_seen": "2026-12-13T01:16:01+00:00",
-      "per_bar": 3.37,
-      "prev_price": 44.99,
-      "price": 40.49,
-      "price_changed_at": "2026-12-12T08:48:49+00:00",
+      "per_bar": 3.33,
+      "prev_price": 40.49,
+      "price": 39.99,
+      "price_changed_at": "2026-12-13T14:33:12+00:00",
       "store": "Supplements Canada",
-      "title": "Grenade Soft Core Protein Bar - 12 x 50g / Box *HOT NEW ARRIVAL* DOOR CRASHER*",
+      "title": "Grenade Soft Core Protein Bar - 12 x 50g / Box *HOT NEW ARRIVAL* INTRO OFFER*",
       "url": "https://supplementscanada.com/products/grenade-soft-core-protein-bar-12-x-50g-box?variant=68023072391241"
     },
     "Supplements Canada:16009100197961:68040609824841": {
@@ -44889,7 +44784,7 @@
       "count": 12,
       "first_seen": "2026-09-26T23:21:32+00:00",
       "flavor": "Tiramisu Cream",
-      "in_stock": true,
+      "in_stock": false,
       "last_seen": "2026-12-13T01:16:01+00:00",
       "per_bar": 4.17,
       "prev_price": null,
@@ -50687,81 +50582,6 @@
       "store": "Vita-Plus",
       "title": "Misfits Plant-Based Protein Bars (1 Bar)",
       "url": "https://vita-plus.ca/products/misfits-plant-based-protein-bars-1-bar?variant=41768364081215"
-    },
-    "Vita-Plus:7814845104191:41768375812159": {
-      "best_before": null,
-      "count": 15,
-      "first_seen": "2026-09-26T23:21:32+00:00",
-      "flavor": "Caramel Fudge / 15 Bars",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.67,
-      "prev_price": null,
-      "price": 54.99,
-      "price_changed_at": null,
-      "store": "Vita-Plus",
-      "title": "Misfits Plant-Based Protein Bars (15 Bars)",
-      "url": "https://vita-plus.ca/products/misfits-plant-based-protein-bars-12-bars?variant=41768375812159"
-    },
-    "Vita-Plus:7814845104191:41768375844927": {
-      "best_before": null,
-      "count": 15,
-      "first_seen": "2026-09-26T23:21:32+00:00",
-      "flavor": "Peanut Butter Fudge / 15 Bars",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.67,
-      "prev_price": null,
-      "price": 54.99,
-      "price_changed_at": null,
-      "store": "Vita-Plus",
-      "title": "Misfits Plant-Based Protein Bars (15 Bars)",
-      "url": "https://vita-plus.ca/products/misfits-plant-based-protein-bars-12-bars?variant=41768375844927"
-    },
-    "Vita-Plus:7814845104191:41768375877695": {
-      "best_before": null,
-      "count": 15,
-      "first_seen": "2026-09-26T23:21:32+00:00",
-      "flavor": "Cookie Dough / 15 Bars",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.67,
-      "prev_price": null,
-      "price": 54.99,
-      "price_changed_at": null,
-      "store": "Vita-Plus",
-      "title": "Misfits Plant-Based Protein Bars (15 Bars)",
-      "url": "https://vita-plus.ca/products/misfits-plant-based-protein-bars-12-bars?variant=41768375877695"
-    },
-    "Vita-Plus:7814845104191:41768375910463": {
-      "best_before": null,
-      "count": 15,
-      "first_seen": "2026-09-26T23:21:32+00:00",
-      "flavor": "Cookie Butter / 15 Bars",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.67,
-      "prev_price": null,
-      "price": 54.99,
-      "price_changed_at": null,
-      "store": "Vita-Plus",
-      "title": "Misfits Plant-Based Protein Bars (15 Bars)",
-      "url": "https://vita-plus.ca/products/misfits-plant-based-protein-bars-12-bars?variant=41768375910463"
-    },
-    "Vita-Plus:7814845104191:41768375943231": {
-      "best_before": null,
-      "count": 15,
-      "first_seen": "2026-09-26T23:21:32+00:00",
-      "flavor": "Caramel Popcorn / 15 Bars",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.67,
-      "prev_price": null,
-      "price": 54.99,
-      "price_changed_at": null,
-      "store": "Vita-Plus",
-      "title": "Misfits Plant-Based Protein Bars (15 Bars)",
-      "url": "https://vita-plus.ca/products/misfits-plant-based-protein-bars-12-bars?variant=41768375943231"
     },
     "Vita-Plus:7829994242111:41812700135487": {
       "best_before": "2026-10-31",
@@ -59373,21 +59193,6 @@
       "title": "Made with Local Real Food Bar Case Lemon Square (4 x 53 g)",
       "url": "https://well.ca/products/made-with-local-real-food-bar-case_319979.html"
     },
-    "Well.ca:320132:320132": {
-      "best_before": null,
-      "count": 1,
-      "first_seen": "2026-09-27T00:47:07+00:00",
-      "flavor": "",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.59,
-      "prev_price": 3.78,
-      "price": 3.59,
-      "price_changed_at": "2026-11-09T08:04:20+00:00",
-      "store": "Well.ca",
-      "title": "Alani Nu Protein Bar Caramel Crunch (48 g)",
-      "url": "https://well.ca/products/alani-nu-protein-bar-caramel-crunch_320132.html"
-    },
     "Well.ca:320133:320133": {
       "best_before": null,
       "count": 1,
@@ -60444,7 +60249,7 @@
       "first_seen": "2026-09-28T17:42:15+00:00",
       "flavor": "",
       "in_stock": true,
-      "last_seen": "2026-12-09T02:42:29+00:00",
+      "last_seen": "2026-12-13T14:33:12+00:00",
       "per_bar": 2.99,
       "prev_price": 2.84,
       "price": 2.99,
@@ -60459,7 +60264,7 @@
       "first_seen": "2026-09-28T17:42:15+00:00",
       "flavor": "",
       "in_stock": true,
-      "last_seen": "2026-12-09T02:42:29+00:00",
+      "last_seen": "2026-12-13T14:33:12+00:00",
       "per_bar": 2.99,
       "prev_price": 2.24,
       "price": 2.99,
@@ -61173,36 +60978,6 @@
       "title": "Simply Protein Dipped Snack Bar Chocoberry (25 g)",
       "url": "https://well.ca/products/simply-protein-dipped-snack-bar_364258.html"
     },
-    "Well.ca:364450:364450": {
-      "best_before": null,
-      "count": 3,
-      "first_seen": "2026-11-10T02:14:11+00:00",
-      "flavor": "",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.99,
-      "prev_price": null,
-      "price": 11.97,
-      "price_changed_at": null,
-      "store": "Well.ca",
-      "title": "TruBar Protein Bar Oh Oh Cookie Dough Bundle (3 x 50 g)",
-      "url": "https://well.ca/products/trubar-protein-bar-oh-oh-cookie_364450.html"
-    },
-    "Well.ca:364451:364451": {
-      "best_before": null,
-      "count": 6,
-      "first_seen": "2026-09-27T00:47:07+00:00",
-      "flavor": "",
-      "in_stock": true,
-      "last_seen": "2026-11-13T01:54:29+00:00",
-      "per_bar": 3.99,
-      "prev_price": null,
-      "price": 23.94,
-      "price_changed_at": null,
-      "store": "Well.ca",
-      "title": "TruBar Protein Bar Oh Oh Cookie Dough Bundle (6 x 50 g)",
-      "url": "https://well.ca/products/trubar-protein-bar-oh-oh-cookie_364451.html"
-    },
     "Well.ca:364452:364452": {
       "best_before": null,
       "count": 3,
@@ -61789,6 +61564,6 @@
       "url": "https://well.ca/products/pure-protein-bar-chewy-chocolate_97331.html"
     }
   },
-  "last_run": "2026-12-13T01:16:01+00:00",
+  "last_run": "2026-12-13T14:33:12+00:00",
   "version": 1
 }
