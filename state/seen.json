@@ -77,7 +77,7 @@
     },
     "Supplements Canada": {
       "fail_streak": 0,
-      "usual_products": 937,
+      "usual_products": 938,
       "warned": false
     },
     "Supplements Direct": {
@@ -97,12 +97,12 @@
     },
     "Vitamart": {
       "fail_streak": 0,
-      "usual_products": 13190,
+      "usual_products": 13202,
       "warned": false
     },
     "Well.ca": {
       "fail_streak": 0,
-      "usual_products": 326,
+      "usual_products": 328,
       "warned": false
     }
   },
@@ -15761,7 +15761,7 @@
       "per_bar": 3.55,
       "prev_price": 49.99,
       "price": 3.55,
-      "price_changed_at": "2026-12-26T10:14:55+00:00",
+      "price_changed_at": "2026-12-26T16:29:38+00:00",
       "store": "Protein \u00e0 Rabais",
       "title": "Quest Peanut Butter Cups \u2013 Chocolat & Beurre d\u2019Arachide",
       "url": "https://www.proteinarabais.com/quest-peanut-butter-cups-chocolat-et-beurre-darachide"
@@ -25949,7 +25949,7 @@
       "count": 12,
       "first_seen": "2026-09-27T00:47:07+00:00",
       "flavor": "Choco Shot   exp. 03/2027",
-      "in_stock": true,
+      "in_stock": false,
       "last_seen": "2026-12-26T02:24:12+00:00",
       "per_bar": 2.5,
       "prev_price": 29.0,
@@ -57046,7 +57046,7 @@
       "count": 12,
       "first_seen": "2026-11-03T21:08:02+00:00",
       "flavor": "Case of 12 x 120g",
-      "in_stock": false,
+      "in_stock": true,
       "last_seen": "2026-12-26T02:24:12+00:00",
       "per_bar": 5.46,
       "prev_price": 65.7,
@@ -59892,6 +59892,51 @@
       "store": "Well.ca",
       "title": "Quest Nutrition Protein Tortilla Chips Nacho Cheese (32 g)",
       "url": "https://well.ca/products/quest-nutrition-protein-tortilla_183444.html"
+    },
+    "Well.ca:186324:186324": {
+      "best_before": null,
+      "count": 1,
+      "first_seen": "2026-12-26T16:29:38+00:00",
+      "flavor": "",
+      "in_stock": true,
+      "last_seen": "2026-12-26T16:29:38+00:00",
+      "per_bar": 1.49,
+      "prev_price": null,
+      "price": 1.49,
+      "price_changed_at": null,
+      "store": "Well.ca",
+      "title": "No Sugar Company Keto Bomb Dark Chocolate Peanut Butter (17 g)",
+      "url": "https://well.ca/products/no-sugar-company-keto-bomb-dark_186324.html"
+    },
+    "Well.ca:186327:186327": {
+      "best_before": null,
+      "count": 1,
+      "first_seen": "2026-12-26T16:29:38+00:00",
+      "flavor": "",
+      "in_stock": true,
+      "last_seen": "2026-12-26T16:29:38+00:00",
+      "per_bar": 1.49,
+      "prev_price": null,
+      "price": 1.49,
+      "price_changed_at": null,
+      "store": "Well.ca",
+      "title": "No Sugar Company Keto Bomb Dark Chocolate Fudge Brownie (17 g)",
+      "url": "https://well.ca/products/no-sugar-company-keto-bomb-dark_186327.html"
+    },
+    "Well.ca:186328:186328": {
+      "best_before": null,
+      "count": 10,
+      "first_seen": "2026-12-26T16:29:38+00:00",
+      "flavor": "",
+      "in_stock": true,
+      "last_seen": "2026-12-26T16:29:38+00:00",
+      "per_bar": 1.45,
+      "prev_price": null,
+      "price": 14.52,
+      "price_changed_at": null,
+      "store": "Well.ca",
+      "title": "No Sugar Company Keto Bomb Dark Chocolate Fudge Brownie (10 x 17 g)",
+      "url": "https://well.ca/products/no-sugar-company-keto-bomb-dark_186328.html"
     },
     "Well.ca:186329:186329": {
       "best_before": null,
@@ -63584,6 +63629,6 @@
       "url": "https://well.ca/products/pure-protein-bar-chewy-chocolate_97331.html"
     }
   },
-  "last_run": "2026-12-26T10:14:55+00:00",
+  "last_run": "2026-12-26T16:29:38+00:00",
   "version": 1
 }
